@@ -1,0 +1,82 @@
+{
+ "h_mm": 0.025,
+ "c_rule": 2.81,
+ "v_A": 0.32,
+ "R0": 8.0,
+ "cap_deg": 110,
+ "d_DF": 4.4,
+ "mesh0": {
+  "mesh_id": "cap-blue-h0.0248-s0-n997975-211ad6db",
+  "n": 997975,
+  "edge_mean": 0.024822639706607814,
+  "edge_cv": 0.2841648209326182,
+  "positive_offdiag_K": 30,
+  "seconds_built": 153.24629998207092
+ },
+ "stepping_vs_dijkstra_max_abs_dT_days": 1.3287149158713873e-12,
+ "stepping_vs_dijkstra_occupied_mismatch": 0,
+ "growth_physical_speed_ratio": 0.9991029633590951,
+ "growth_sector_cv": 0.02714598464412708,
+ "mesh1": {
+  "mesh_id": "cap-blue-h0.0248-s1-n997975-6d4fb8ce",
+  "n": 997975,
+  "edge_mean": 0.024821155779867588,
+  "edge_cv": 0.28437300551154854,
+  "positive_offdiag_K": 47,
+  "seconds_built": 294.2099633216858
+ },
+ "random": {
+  "c_mesh": 2.9821395471867542,
+  "c_runs": [
+   [
+    2.9655564910472614,
+    2.963901830618602,
+    2.9448273292056686
+   ],
+   [
+    2.98019806548003,
+    3.0454009789386034,
+    2.9943696821189874
+   ]
+  ],
+  "c_run_sd": 0.035085134383331405,
+  "speed_median": 0.3396030801066766,
+  "cv_direction": 0.0,
+  "cv_quenched": 0.008635551133336949,
+  "cv_eden_single_run": 0.03802405766122668,
+  "cv_total_single_run": 0.03620553344080795,
+  "harmonic_amp_rel_grand_mean": [
+   0.0026816692163226506,
+   0.007152562235939506,
+   0.010744963426307033,
+   0.0027495078325552014,
+   0.004785339990196926,
+   0.00971611482303209
+  ],
+  "early_late_ratio": 0.9762844499266714
+ },
+ "criteria": {
+  "sector_cv_lt_5pct": true,
+  "eccentricity_within_5pct": true,
+  "growth_within_5pct": true
+ },
+ "provenance": {
+  "model": "V4",
+  "spec_version": "3.0.2",
+  "spec_sha256": "a7e31f81b3c06af98f11f74c3e958e887dc468bc6709b13d14a3832f7510b1d2",
+  "code_version": "7a82a126d1b1f2b44e229023ecb33b921d966cdf-dirty",
+  "mesh_id": [
+   "cap-blue-h0.0248-s0-n997975-211ad6db",
+   "cap-blue-h0.0248-s1-n997975-6d4fb8ce"
+  ],
+  "bio_seed": "eden seeds 1000*mesh+seed",
+  "obs_seed": null,
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "numba": "0.68.1"
+ },
+ "seconds": 296.22866201400757
+}

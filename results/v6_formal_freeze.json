@@ -1,0 +1,25 @@
+{
+ "frozen": "2026-11-30",
+ "n_per_arm_and_mode": 1800,
+ "start_index": 40,
+ "arms": [
+  "YA-patched",
+  "MY-fixed"
+ ],
+ "modes": [
+  "+",
+  "-"
+ ],
+ "spec_file": "SRVT_v3.0.3_Frozen_Specification.md",
+ "spec_sha256": "26fdb323e290e9def213e1ea456bd610c2ea8ef5f1b5c9e52b582cceebe713ad",
+ "source_manifest_sha256": "b201124550c71488a3cc23ed32dbdbb14babb47de80e5749f053bf56dd49d140",
+ "analysis_files": {
+  "scripts/v6_formal_summary.py": "7989e13da77e94dfb2de8169b5a4b899ee65acf6d9239a9645f993acd7d257fe",
+  "prereg/V6_K4_statistics.md": "554bc5ee555ecd5363375aac15d04fa56adcf62d387184b705539766713d4803",
+  "results/v6_template.json": "f1367cf613cb467de093924c37a3ac8160862e0a6806aba9d5bf5f0e642525cb",
+  "results/v6_varpilot_analysis.json": "255b4ebb858a27e6e39b1780c936dd92f69bf946b103ab6cf281b1abef48f6ab",
+  "srvt/v6/stats.py": "3fbd14827c47f51854a0178c965db819e7e1d42e612e31b0c3fa8f3b5d5cfe74",
+  "srvt/v6/power.py": "5f764dd76e1812f4e7908572a8780f084fc7ed17cce5a4e6ba7f84255b7b8e16",
+  "srvt/v6/pilot.py": "e64f3604ec67a47e0e6542fc976ef642971b08de2df51c8f57f35393224eda8f"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "edge_target": 0.24,
+      "n_vertices": 1022,
+      "n_triangles": 1995,
+      "mean_edge": 0.24493048327853642,
+      "identity_max_abs": 1.1879386363489175e-14,
+      "additive_max_abs": 0.00014109212768120827,
+      "absorber_max_abs_tissue": 0.00047525679463272796,
+      "boundary_gradient_smd": 0.001950631552743551
+    },
+    {
+      "edge_target": 0.12,
+      "n_vertices": 4056,
+      "n_triangles": 8036,
+      "mean_edge": 0.12150637276184048,
+      "identity_max_abs": 1.6653345369377348e-14,
+      "additive_max_abs": 0.0001332120194627029,
+      "absorber_max_abs_tissue": 0.0011638436081933268,
+      "boundary_gradient_smd": 0.0016773454432517513
+    }
+  ],
+  "notes": "Synthetic spherical-cap P1 verification; formal V1 boundary statistic remains tied to production geometry."
+}

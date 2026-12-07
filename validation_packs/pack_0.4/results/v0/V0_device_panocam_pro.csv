@@ -1,0 +1,7 @@
+item,value,status
+device_family,Visunex PanoCam Pro,identified from user-supplied device image; local confirmation pending
+nominal_wide_field_FOV,130 degrees,published/device literature
+high_magnification_lens,70 degrees (MaxMag),published/device literature; local use unknown
+sensor_resolution,13 megapixel,published/device literature
+published_130deg_image_dimensions,4160 x 3120 px,reported in a PanoCam PRO 130-degree ROP study; local export confirmation pending
+DICOM,compatible,published/device literature

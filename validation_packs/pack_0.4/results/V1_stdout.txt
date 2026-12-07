@@ -1,0 +1,13 @@
+{
+  "identity_max_abs": {
+    "0.01": 1.709743457922741e-14,
+    "30.0": 1.5654144647214707e-14,
+    "3000.0": 1.4654943925052066e-14
+  },
+  "identity_pass": true,
+  "additive_limit_max_abs": 0.00012106261070748969,
+  "absorber_limit_max_abs": 0.0009402982225293125,
+  "limit_pass": true,
+  "status": "PLANAR_LIMITS_PASS_SPHERICAL_PENDING",
+  "pending": "Spherical P1-FEM and ora boundary-sensitivity arm required for formal V1 PASS."
+}

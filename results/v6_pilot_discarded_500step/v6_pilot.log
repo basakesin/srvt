@@ -1,0 +1,22 @@
+YA-patched_plus_000 500 s
+YA-original_plus_000 503 s
+MY-fixed_plus_000 155 s
+YA-original_minus_000 636 s
+MY-fixed_minus_000 153 s
+YA-patched_minus_000 644 s
+YA-original_plus_001 451 s
+YA-patched_plus_001 451 s
+MY-fixed_plus_001 73 s
+YA-original_minus_001 283 s
+YA-patched_minus_001 280 s
+MY-fixed_minus_001 74 s
+YA-original_plus_002 266 s
+YA-patched_plus_002 257 s
+MY-fixed_plus_002 80 s
+YA-original_minus_002 269 s
+MY-fixed_minus_002 74 s
+YA-patched_minus_002 267 s
+YA-patched_plus_003 257 s
+YA-original_plus_003 265 s
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-3vug5pg9', '/mp-g3w73p3e', '/mp-5wa_3594', '/mp-eermfag5', '/mp-n51wl43i', '/mp-qabyx4i_'}
+  warnings.warn(

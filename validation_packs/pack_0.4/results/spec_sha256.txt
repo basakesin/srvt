@@ -1,0 +1,1 @@
+6c41e04db3a77abe9911fc6ffe4d9f890f89f0fa41da0a70da6fe2098bb4d3ad  SPEC_LOCKED.md

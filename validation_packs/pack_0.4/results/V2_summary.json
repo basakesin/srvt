@@ -1,0 +1,11 @@
+{
+  "n_crossovers": 12,
+  "bi_c_min": 1.882018083551396,
+  "bi_c_max": 2.0100944910527314,
+  "bi_c_median": 1.9333327506901523,
+  "max_relative_deviation_from_median": 0.0397043604289935,
+  "pairwise_range_over_median": 0.06624643763760547,
+  "frozen_tolerance_relative": 0.15,
+  "status": "PLANAR_PRECHECK_PASS",
+  "note": "Formal V2 still requires the same check on the spherical production/validation grids."
+}

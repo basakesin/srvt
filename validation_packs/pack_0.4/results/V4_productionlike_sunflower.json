@@ -1,0 +1,9 @@
+{
+  "edge_target": 0.05,
+  "n_vertices": 23721,
+  "mean_edge": 0.050606346062718195,
+  "n_seeds": 32,
+  "ensemble_front_speed": 0.11935303445985355,
+  "c_mesh": 2.3584598325264428,
+  "sector_speed_cv": 0.04411546609577787
+}

@@ -1,0 +1,12 @@
+{
+  "grid_h_over_ellD": 0.05,
+  "n_pi": 21,
+  "n_delta_v": 8,
+  "my_delta_v": 0.1,
+  "g_ref_my_pi0": 0.0775692782155549,
+  "beta_phys_mm_day_per_unit_grad": 7.11,
+  "v0_mm_day": 0.5515175681125953,
+  "identity_check_beta_recovered": 7.11,
+  "status": "PLANAR_TABLE_COMPLETE",
+  "note": "Frozen V3 PASS requires the production canonical table and exact MY-fixed mapping after V8 solver equivalence."
+}

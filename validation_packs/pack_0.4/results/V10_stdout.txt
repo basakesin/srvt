@@ -1,0 +1,12 @@
+{
+  "same_cells": true,
+  "same_support": true,
+  "same_tips": true,
+  "cell_sha256": "d58cff28aba523bff002624079a5ae8ec92c80c16de717f801c143432bc2530d",
+  "support_sha256": "91d52627a4e6fc94c0a29480822399e3fdffafb56855007e3056a0de0f67e508",
+  "tips_sha256": "b4f6e042fd88cef2c892a3e152d60f4509ca0b5c257468247eb7c494ce4011eb",
+  "branch_count": 35,
+  "n_tips": 45,
+  "status": "LOCAL_PASS",
+  "note": "Formal V10 remains pending until the same frozen run is compared on Windows and Linux."
+}

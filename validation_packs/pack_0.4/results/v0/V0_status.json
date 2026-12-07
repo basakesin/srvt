@@ -1,0 +1,18 @@
+{
+  "status": "PARTIAL",
+  "formal_pass": false,
+  "locked_now": {
+    "d_DF_mm": 4.4,
+    "d_DF_sensitivity_mm": 0.4,
+    "device_family_provisional": "Visunex PanoCam Pro",
+    "nominal_FOV_deg": 130,
+    "published_image_dimensions_px": [4160, 3120]
+  },
+  "still_open": [
+    "R(t) mapping",
+    "r_c",
+    "sigma transition width",
+    "S(t), L_ora(t), Theta_ora(t) numerical tables",
+    "local PanoCam lens/export confirmation"
+  ]
+}

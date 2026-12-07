@@ -1,0 +1,26 @@
+{
+ "YA-patched +": {
+  "file": "YA-patched_plus_027.npz",
+  "longest_run_cells": 116.93986308188452,
+  "runs_ge_20": 6,
+  "longest_net_cells": 86.07372964441882
+ },
+ "MY-fixed +": {
+  "file": "MY-fixed_plus_020.npz",
+  "longest_run_cells": 120.64520517351829,
+  "runs_ge_20": 11,
+  "longest_net_cells": 71.89291735492856
+ },
+ "YA-patched -": {
+  "file": "YA-patched_minus_037.npz",
+  "longest_run_cells": 178.47333654257346,
+  "runs_ge_20": 11,
+  "longest_net_cells": 121.84341230690555
+ },
+ "MY-fixed -": {
+  "file": "MY-fixed_minus_035.npz",
+  "longest_run_cells": 119.29826622244619,
+  "runs_ge_20": 8,
+  "longest_net_cells": 90.2251679793846
+ }
+}

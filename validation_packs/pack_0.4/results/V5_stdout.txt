@@ -1,0 +1,29 @@
+{
+  "n_tips": 10000,
+  "n_steps": 1000,
+  "step_len_mm": 0.00284375,
+  "mean_displacement_mm": [
+    0.0003469676428805433,
+    -0.0003643169839974019
+  ],
+  "SE_mm": [
+    0.000634192869003513,
+    0.000637795367645441
+  ],
+  "abs_z": [
+    0.5471011420007331,
+    0.5712129665387137
+  ],
+  "mean_displacement_within_3SE": true,
+  "kappa0_uniform_KS_D": 0.003101952853059864,
+  "kappa0_uniform_KS_p": 0.2904169207609806,
+  "projection_errors_mm": {
+    "0.05": 6.510264083025011e-07,
+    "0.1": 5.2078451065660495e-06,
+    "0.2": 4.165104863866551e-05,
+    "0.4": 0.0003328342244339059
+  },
+  "projection_all_below_1e-3": true,
+  "status": "PASS",
+  "note": "KS is descriptive support for the frozen iid-uniform equivalence; the frozen numeric gates are zero-drift within 3 SE and projection error <1e-3 mm."
+}

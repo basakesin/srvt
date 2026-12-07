@@ -1,0 +1,82 @@
+{
+ "h_mm": 0.035,
+ "c_rule": 2.81,
+ "v_A": 0.32,
+ "R0": 8.0,
+ "cap_deg": 110,
+ "d_DF": 4.4,
+ "mesh0": {
+  "mesh_id": "cap-blue-h0.0348-s0-n509364-6f2fe8ac",
+  "n": 509364,
+  "edge_mean": 0.03475227117747012,
+  "edge_cv": 0.2837374611033039,
+  "positive_offdiag_K": 30,
+  "seconds_built": 93.5703353881836
+ },
+ "stepping_vs_dijkstra_max_abs_dT_days": 1.3251622021925868e-12,
+ "stepping_vs_dijkstra_occupied_mismatch": 0,
+ "growth_physical_speed_ratio": 1.003142106176784,
+ "growth_sector_cv": 0.041501574432304414,
+ "mesh1": {
+  "mesh_id": "cap-blue-h0.0348-s1-n509364-8576653a",
+  "n": 509364,
+  "edge_mean": 0.034750737409325876,
+  "edge_cv": 0.2844088605310541,
+  "positive_offdiag_K": 32,
+  "seconds_built": 160.87559533119202
+ },
+ "random": {
+  "c_mesh": 2.932299613985923,
+  "c_runs": [
+   [
+    2.9907585576012132,
+    2.865220523120438,
+    2.90403288567636
+   ],
+   [
+    2.9656731029169774,
+    2.9045232932145044,
+    2.9665394545702886
+   ]
+  ],
+  "c_run_sd": 0.04852275825613979,
+  "speed_median": 0.3339273581763329,
+  "cv_direction": 0.0,
+  "cv_quenched": 0.0,
+  "cv_eden_single_run": 0.052066254388883244,
+  "cv_total_single_run": 0.04863704598131679,
+  "harmonic_amp_rel_grand_mean": [
+   0.005849083885439834,
+   0.007718829999405277,
+   0.013872477289035746,
+   0.004898265785926674,
+   0.01285709779206249,
+   0.009206480228402123
+  ],
+  "early_late_ratio": 0.9797724413878922
+ },
+ "criteria": {
+  "sector_cv_lt_5pct": true,
+  "eccentricity_within_5pct": true,
+  "growth_within_5pct": true
+ },
+ "provenance": {
+  "model": "V4",
+  "spec_version": "3.0.2",
+  "spec_sha256": "a7e31f81b3c06af98f11f74c3e958e887dc468bc6709b13d14a3832f7510b1d2",
+  "code_version": "f901daf412f569a6146304cea46b00a3c2dfaaf9",
+  "mesh_id": [
+   "cap-blue-h0.0348-s0-n509364-6f2fe8ac",
+   "cap-blue-h0.0348-s1-n509364-8576653a"
+  ],
+  "bio_seed": "eden seeds 1000*mesh+seed",
+  "obs_seed": null,
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "numba": "0.68.1"
+ },
+ "seconds": 161.77612972259521
+}

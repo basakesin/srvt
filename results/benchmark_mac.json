@@ -1,0 +1,38 @@
+{
+ "4": {
+  "wall_s": 275.0180790424347,
+  "runs_per_hour_full_length": 104.7203882023924,
+  "seconds_per_full_run": {
+   "YA-patched": 157.29771894216537,
+   "MY-fixed": 66.15618228912354
+  },
+  "peak_ram_GB": 6.761971712
+ },
+ "6": {
+  "wall_s": 361.5987300872803,
+  "runs_per_hour_full_length": 119.46944611661849,
+  "seconds_per_full_run": {
+   "YA-patched": 199.8566770950953,
+   "MY-fixed": 89.8931086063385
+  },
+  "peak_ram_GB": 8.279310336
+ },
+ "8": {
+  "wall_s": 405.8655529022217,
+  "runs_per_hour_full_length": 141.9189177009969,
+  "seconds_per_full_run": {
+   "YA-patched": 225.27092245221138,
+   "MY-fixed": 104.68221414089203
+  },
+  "peak_ram_GB": 10.018193408
+ },
+ "10": {
+  "wall_s": 468.2911458015442,
+  "runs_per_hour_full_length": 153.7505046711105,
+  "seconds_per_full_run": {
+   "YA-patched": 267.5568329334259,
+   "MY-fixed": 123.93864903450012
+  },
+  "peak_ram_GB": 11.776131072
+ }
+}

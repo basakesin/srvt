@@ -1,0 +1,22 @@
+{
+  "spec_version": "SRVT v3.0.1 \u2014 Frozen Theoretical Specification",
+  "pack_version": "0.1.0",
+  "V1_identity_max_abs": {
+    "0.01": 9.103828801926284e-15,
+    "30.0": 9.658940314238862e-15,
+    "3000.0": 8.548717289613705e-15
+  },
+  "V1_additive_proxy_max_abs": 0.00010243884797016267,
+  "V1_dirichlet_proxy_max_abs": 0.001159807229665812,
+  "V5_uniform_mean_vector": [
+    0.001888346127435159,
+    -8.419714821102992e-05
+  ],
+  "V5_projection_error_mm": {
+    "0.05": 6.510264083025011e-07,
+    "0.1": 5.2078451065660495e-06,
+    "0.2": 4.165104863866551e-05,
+    "0.4": 0.0003328342244339059
+  },
+  "note": "Smoke checks only; these do not constitute formal PASS for V1/V5 until frozen geometries and full criteria are run."
+}

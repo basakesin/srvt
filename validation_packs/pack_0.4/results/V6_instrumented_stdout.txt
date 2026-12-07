@@ -1,0 +1,8 @@
+{
+  "n_seeds": 1,
+  "n_snapshots_per_seed": 13,
+  "min_faz_occupancy": 0.0,
+  "max_temporal_corridor_score": 1.0,
+  "max_notch_index": 0.08832732246875458,
+  "status": "single-seed instrumented 512-grid developmental run in limited workspace; not formal V6 (requires frozen 1024-grid and published-realisation reference spread)."
+}

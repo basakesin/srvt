@@ -1,0 +1,14 @@
+{
+  "L": 512,
+  "steps": 1000,
+  "elapsed_s": 3.0819907188415527,
+  "seed": 20261017,
+  "vessel_pixels": 1266,
+  "support_pixels": 17466,
+  "n_tips_final": 45,
+  "branch_count": 35,
+  "support_fraction_inside_faz_radius": 0.0,
+  "finite_oxygen": true,
+  "status": "SMOKE_PASS",
+  "note": "Not V6. V6 requires the frozen 1024^2/20,000-step setup and six phenotypes."
+}

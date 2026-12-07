@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results/**/*.npz
+.pytest_cache/
+results/v6_replay/*.npy

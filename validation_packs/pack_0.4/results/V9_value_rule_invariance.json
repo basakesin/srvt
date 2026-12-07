@@ -1,0 +1,15 @@
+{
+  "pi_grid": [
+    0,
+    0.001,
+    0.1,
+    1,
+    30,
+    1000.0,
+    10000.0
+  ],
+  "max_abs_xi_difference": 0.0,
+  "max_abs_branch_probability_difference": 0.0,
+  "pass": true,
+  "criterion": "At fixed geometry, migration inhibition and branching are identical across Pi."
+}

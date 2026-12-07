@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "method": "hex",
+      "edge_target": 0.24,
+      "n_vertices": 1022,
+      "mean_edge": 0.24493048327853642,
+      "n_seeds": 16,
+      "sector_speed_cv": 0.13053538753442184,
+      "sector_speed_min": 0.3379835264175166,
+      "sector_speed_max": 0.6533075148260095
+    },
+    {
+      "method": "hex",
+      "edge_target": 0.16,
+      "n_vertices": 2290,
+      "mean_edge": 0.16149847734666278,
+      "n_seeds": 16,
+      "sector_speed_cv": 0.08926045161673983,
+      "sector_speed_min": 0.27447971886199074,
+      "sector_speed_max": 0.43473891089917316
+    },
+    {
+      "method": "hex",
+      "edge_target": 0.12,
+      "n_vertices": 4056,
+      "mean_edge": 0.12150637276184048,
+      "n_seeds": 16,
+      "sector_speed_cv": 0.07725226398033169,
+      "sector_speed_min": 0.24598861646328446,
+      "sector_speed_max": 0.32950461196178715
+    },
+    {
+      "method": "sunflower",
+      "edge_target": 0.24,
+      "n_vertices": 1114,
+      "mean_edge": 0.23840945529577515,
+      "n_seeds": 16,
+      "sector_speed_cv": 0.1045200443097968,
+      "sector_speed_min": 0.43855458593628255,
+      "sector_speed_max": 0.6760926841417914
+    },
+    {
+      "method": "sunflower",
+      "edge_target": 0.16,
+      "n_vertices": 2426,
+      "mean_edge": 0.15961755752604323,
+      "n_seeds": 16,
+      "sector_speed_cv": 0.07974248610652164,
+      "sector_speed_min": 0.31669726811690896,
+      "sector_speed_max": 0.44503032773600837
+    },
+    {
+      "method": "sunflower",
+      "edge_target": 0.12,
+      "n_vertices": 4242,
+      "mean_edge": 0.12043572192408959,
+      "n_seeds": 16,
+      "sector_speed_cv": 0.05635135920032325,
+      "sector_speed_min": 0.25636046016649133,
+      "sector_speed_max": 0.3238212992581694
+    }
+  ],
+  "criterion": "sector-speed CV < 0.05 with inhibitor off; comparison is implementation selection, not a model change."
+}

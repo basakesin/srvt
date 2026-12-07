@@ -1,0 +1,13 @@
+mesh 0: n=997975 edge 0.02482 cv 0.284 posK 30 (153s)
+  eden seed 0: median sector speed 0.3377 mm/day -> c = 2.9656 (154s)
+  eden seed 1: median sector speed 0.3375 mm/day -> c = 2.9639 (154s)
+  eden seed 2: median sector speed 0.3354 mm/day -> c = 2.9448 (155s)
+  stepping vs Dijkstra: max |dT| = 1.33e-12 d, occupancy mismatch 0 (159s)
+  growth: physical/static speed 0.9991, sector CV 0.0271 (161s)
+mesh 1: n=997975 edge 0.02482 cv 0.284 posK 47 (294s)
+  eden seed 0: median sector speed 0.3394 mm/day -> c = 2.9802 (295s)
+  eden seed 1: median sector speed 0.3468 mm/day -> c = 3.0454 (296s)
+  eden seed 2: median sector speed 0.3410 mm/day -> c = 2.9944 (296s)
+random: {"c_mesh": 2.9821395471867542, "c_runs": [[2.9655564910472614, 2.963901830618602, 2.9448273292056686], [2.98019806548003, 3.0454009789386034, 2.9943696821189874]], "c_run_sd": 0.035085134383331405, "speed_median": 0.3396030801066766, "cv_direction": 0.0, "cv_quenched": 0.008635551133336949, "cv_eden_single_run": 0.03802405766122668, "cv_total_single_run": 0.03620553344080795, "harmonic_amp_rel_grand_mean": [0.0026816692163226506, 0.007152562235939506, 0.010744963426307033, 0.0027495078325552014, 0.004785339990196926, 0.00971611482303209], "early_late_ratio": 0.9762844499266714} 
+criteria: {'sector_cv_lt_5pct': True, 'eccentricity_within_5pct': True, 'growth_within_5pct': True}
+done (296s)
