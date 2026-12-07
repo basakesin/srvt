@@ -1,0 +1,177 @@
+{
+ "folder": "results/v6_mac_mini",
+ "start": 5000,
+ "n": 20,
+ "problems": [],
+ "runs_with_other_spec_hash": 0,
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "modes": {
+  "+": {
+   "critical": {
+    "G_orientation": {
+     "MY_mean": 0.09820811468828972,
+     "YA_mean": 0.09414764551766698,
+     "diff_in_refSD": 0.12330552357026861,
+     "ci90_in_refSD": [
+      -0.4288966620938122,
+      0.6755077092343494
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "V_verticality": {
+     "MY_mean": 0.01223080776165476,
+     "YA_mean": 0.013394469794047256,
+     "diff_in_refSD": -0.1503855910819005,
+     "ci90_in_refSD": [
+      -0.8157155655720827,
+      0.5149443834082816
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "radial_mean": {
+     "MY_mean": 0.7915944541523801,
+     "YA_mean": 0.8242932935369869,
+     "diff_in_refSD": -0.23272892658485747,
+     "ci90_in_refSD": [
+      -0.6024636747233113,
+      0.13700582155359647
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "vessel_area": {
+     "MY_mean": 19372.1,
+     "YA_mean": 19413.4,
+     "diff_in_refSD": -0.13677853194859274,
+     "ci90_in_refSD": [
+      -0.4479093471881667,
+      0.17435228329098126
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "branch_count": {
+     "MY_mean": 586.2,
+     "YA_mean": 578.25,
+     "diff_in_refSD": 0.25632004032040384,
+     "ci90_in_refSD": [
+      -0.16162191456269204,
+      0.6742619952034997
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "tV_T150": {
+     "MY_mean": 5205.351423430371,
+     "YA_mean": 5208.060656319944,
+     "diff_in_refSD": -0.020724186044829625,
+     "ci90_in_refSD": [
+      -0.45908810554660023,
+      0.417639733456941
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    }
+   },
+   "censored_share": {
+    "MY": 0.0,
+    "YA": 0.0
+   },
+   "mean_seconds": {
+    "MY": 126.03109802007675,
+    "YA": 288.7063652873039
+   },
+   "counts": {
+    "non-equivalent": 1,
+    "inconclusive": 49
+   },
+   "non_equivalent": [
+    "dev_crop_32"
+   ]
+  },
+  "-": {
+   "critical": {
+    "G_orientation": {
+     "MY_mean": 0.0979192838693714,
+     "YA_mean": 0.11280471271296791,
+     "diff_in_refSD": -0.5208041424218657,
+     "ci90_in_refSD": [
+      -1.2500362292392684,
+      0.20842794439553688
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "V_verticality": {
+     "MY_mean": 0.021658531362660736,
+     "YA_mean": 0.01965664917399828,
+     "diff_in_refSD": 0.1708319021803619,
+     "ci90_in_refSD": [
+      -0.37679975653278147,
+      0.7184635608935054
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "radial_mean": {
+     "MY_mean": 0.4011526295001393,
+     "YA_mean": 0.42757969911840743,
+     "diff_in_refSD": -0.24420507020128912,
+     "ci90_in_refSD": [
+      -1.0099331599110064,
+      0.5215230195084283
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "vessel_area": {
+     "MY_mean": 18680.45,
+     "YA_mean": 18533.6,
+     "diff_in_refSD": 0.4498747567256111,
+     "ci90_in_refSD": [
+      -0.002652833566568168,
+      0.9024023470177904
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "branch_count": {
+     "MY_mean": 506.05,
+     "YA_mean": 514.1,
+     "diff_in_refSD": -0.30584590064484113,
+     "ci90_in_refSD": [
+      -1.016076761092472,
+      0.40438495980278977
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    },
+    "tV_T150": {
+     "MY_mean": 3119.5277777777774,
+     "YA_mean": 3183.0718462823725,
+     "diff_in_refSD": -0.48500323018086683,
+     "ci90_in_refSD": [
+      -0.9990183070314197,
+      0.029011846669685995
+     ],
+     "margin_in_refSD": 0.2,
+     "decision": "inconclusive"
+    }
+   },
+   "censored_share": {
+    "MY": 0.0,
+    "YA": 0.0
+   },
+   "mean_seconds": {
+    "MY": 122.09589906930924,
+    "YA": 302.1358287334442
+   },
+   "counts": {
+    "inconclusive": 47
+   },
+   "non_equivalent": []
+  }
+ }
+}
