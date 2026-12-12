@@ -1,0 +1,2 @@
+Each image is one simulated developmental series: 12 panels from step 600 to 7,800 and the final frame (panel titles are model steps; 1 step = 0.21 h). Vessels black, astrocyte support light grey, fovea at the centre, optic disc to the right.
+Score each phenotype 0 = absent, 1 = uncertain, 2 = clear, independently of the other rater. The last item is exploratory: vessel courses that run back towards the disc over a long distance and look biologically implausible (0 absent, 1 uncertain, 2 clear).

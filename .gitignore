@@ -3,3 +3,4 @@ __pycache__/
 results/**/*.npz
 .pytest_cache/
 results/v6_replay/*.npy
+results/v6_fig4/KEY_open_after_rating.json

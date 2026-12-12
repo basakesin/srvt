@@ -1,0 +1,23 @@
+{
+ "model": "V6-Fig4/YA-original",
+ "spec_version": "3.0.3",
+ "spec_sha256": "26fdb323e290e9def213e1ea456bd610c2ea8ef5f1b5c9e52b582cceebe713ad",
+ "code_version": "87cd86c4881d87fb96a7bb4a4436b661514dc47d",
+ "source_manifest_sha256": "b201124550c71488a3cc23ed32dbdbb14babb47de80e5749f053bf56dd49d140",
+ "mesh_id": null,
+ "bio_seed": 6,
+ "obs_seed": null,
+ "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.43",
+ "machine": "x86_64",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "numba": "0.68.1",
+ "arm": "YA-original",
+ "astrocyte_mode": "+",
+ "L": 1024,
+ "mask_r": 500,
+ "steps": 20000,
+ "frame_every": 200,
+ "seconds": 2280.953584909439
+}
