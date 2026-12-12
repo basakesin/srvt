@@ -1,0 +1,8 @@
+[Mon Dec  7 02:22:33 PM +03 2026] fig4 start
+[Mon Dec  7 03:02:58 PM +03 2026] fig4 done rc=0; formal start
+[Sat Dec 12 06:12:38 PM +03 2026] formal done rc=0
+7200 runs checked, 0 problems
+V6 gate: pass
+mode +: pass  rest pass 1.000  non-equivalent []
+mode -: pass  rest pass 0.951  non-equivalent []
+[Sat Dec 12 06:14:52 PM +03 2026] ALL DONE
